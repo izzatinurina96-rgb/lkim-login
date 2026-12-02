@@ -1,8 +1,8 @@
 {
  "sumber": "KPDN PriceCatcher melalui data.gov.my (data terbuka kerajaan)",
  "negeri": "Perak",
- "dijana": "2026-12-01T11:23:09+08:00",
- "data_hingga": "2026-11-30",
+ "dijana": "2026-12-02T11:36:19+08:00",
+ "data_hingga": "2026-12-01",
  "tempoh_hari": 14,
  "item": [
   {
@@ -285,12 +285,12 @@
   {
    "kod": 47,
    "daerah": "Bagan Datuk",
-   "median": 8.49,
+   "median": 8.99,
    "min": 6.99,
    "max": 12.0,
-   "bil": 40,
+   "bil": 39,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -300,7 +300,7 @@
    "max": 13.9,
    "bil": 60,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -308,9 +308,9 @@
    "median": 9.99,
    "min": 7.89,
    "max": 13.9,
-   "bil": 89,
+   "bil": 90,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -318,9 +318,9 @@
    "median": 9.9,
    "min": 7.99,
    "max": 13.9,
-   "bil": 103,
+   "bil": 102,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -330,7 +330,7 @@
    "max": 12.0,
    "bil": 122,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -338,19 +338,19 @@
    "median": 9.99,
    "min": 5.99,
    "max": 16.0,
-   "bil": 269,
+   "bil": 268,
    "premis": 23,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
    "daerah": "Kuala Kangsar",
-   "median": 9.99,
+   "median": 10.0,
    "min": 7.9,
    "max": 13.9,
    "bil": 138,
    "premis": 14,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -358,9 +358,9 @@
    "median": 9.9,
    "min": 7.0,
    "max": 13.0,
-   "bil": 151,
+   "bil": 153,
    "premis": 18,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -368,9 +368,9 @@
    "median": 9.0,
    "min": 6.99,
    "max": 13.9,
-   "bil": 137,
+   "bil": 133,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -380,7 +380,7 @@
    "max": 14.0,
    "bil": 40,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -388,9 +388,9 @@
    "median": 7.99,
    "min": 5.99,
    "max": 14.0,
-   "bil": 31,
+   "bil": 30,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 52,
@@ -495,12 +495,12 @@
   {
    "kod": 55,
    "daerah": "Bagan Datuk",
-   "median": 14.0,
+   "median": 13.49,
    "min": 9.59,
-   "max": 16.99,
+   "max": 16.0,
    "bil": 18,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -520,7 +520,7 @@
    "max": 20.9,
    "bil": 56,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -530,7 +530,7 @@
    "max": 18.0,
    "bil": 57,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -538,9 +538,9 @@
    "median": 10.99,
    "min": 7.0,
    "max": 13.0,
-   "bil": 61,
+   "bil": 62,
    "premis": 6,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -550,17 +550,17 @@
    "max": 16.9,
    "bil": 49,
    "premis": 12,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Kuala Kangsar",
    "median": 12.99,
-   "min": 7.0,
+   "min": 8.99,
    "max": 20.9,
-   "bil": 90,
+   "bil": 91,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -568,19 +568,19 @@
    "median": 14.0,
    "min": 8.0,
    "max": 19.9,
-   "bil": 131,
+   "bil": 129,
    "premis": 15,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Manjung",
-   "median": 10.0,
-   "min": 7.0,
+   "median": 10.95,
+   "min": 7.99,
    "max": 20.9,
-   "bil": 37,
+   "bil": 38,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -718,9 +718,9 @@
    "median": 10.99,
    "min": 9.99,
    "max": 13.9,
-   "bil": 17,
+   "bil": 16,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -728,19 +728,19 @@
    "median": 10.0,
    "min": 5.99,
    "max": 12.0,
-   "bil": 10,
+   "bil": 9,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
    "daerah": "Hulu Perak",
    "median": 9.99,
-   "min": 6.99,
+   "min": 7.99,
    "max": 13.59,
    "bil": 25,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -749,18 +749,18 @@
    "min": 8.59,
    "max": 16.0,
    "bil": 17,
-   "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "premis": 3,
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
    "daerah": "Kinta",
    "median": 10.9,
-   "min": 7.99,
+   "min": 5.99,
    "max": 14.9,
-   "bil": 65,
+   "bil": 60,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -768,19 +768,19 @@
    "median": 10.9,
    "min": 8.99,
    "max": 10.9,
-   "bil": 15,
+   "bil": 14,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
    "daerah": "Larut, Matang & Selama",
-   "median": 10.99,
+   "median": 10.0,
    "min": 8.59,
    "max": 13.59,
    "bil": 17,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -790,7 +790,7 @@
    "max": 12.9,
    "bil": 24,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -800,7 +800,7 @@
    "max": 10.9,
    "bil": 4,
    "premis": 1,
-   "tarikh_terkini": "2026-11-25"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -808,19 +808,19 @@
    "median": 9.99,
    "min": 3.59,
    "max": 15.0,
-   "bil": 12,
+   "bil": 13,
    "premis": 3,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Bagan Datuk",
-   "median": 14.99,
+   "median": 13.99,
    "min": 9.99,
    "max": 17.0,
-   "bil": 23,
+   "bil": 24,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -828,19 +828,19 @@
    "median": 19.9,
    "min": 14.99,
    "max": 24.0,
-   "bil": 53,
+   "bil": 52,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Hilir Perak",
    "median": 15.9,
    "min": 7.99,
-   "max": 19.99,
-   "bil": 75,
+   "max": 22.9,
+   "bil": 73,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -848,9 +848,9 @@
    "median": 16.0,
    "min": 9.99,
    "max": 19.99,
-   "bil": 74,
+   "bil": 72,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -858,9 +858,9 @@
    "median": 14.9,
    "min": 7.99,
    "max": 20.9,
-   "bil": 105,
+   "bil": 101,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -868,19 +868,19 @@
    "median": 16.99,
    "min": 8.9,
    "max": 29.9,
-   "bil": 239,
+   "bil": 232,
    "premis": 23,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Kuala Kangsar",
    "median": 16.0,
    "min": 10.9,
-   "max": 20.0,
-   "bil": 98,
+   "max": 24.0,
+   "bil": 94,
    "premis": 13,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -888,9 +888,9 @@
    "median": 16.0,
    "min": 10.0,
    "max": 29.9,
-   "bil": 118,
+   "bil": 116,
    "premis": 13,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -898,9 +898,9 @@
    "median": 18.0,
    "min": 8.99,
    "max": 25.9,
-   "bil": 93,
+   "bil": 88,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -908,19 +908,19 @@
    "median": 18.9,
    "min": 11.99,
    "max": 24.0,
-   "bil": 31,
+   "bil": 30,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Perak Tengah",
    "median": 16.99,
-   "min": 7.99,
+   "min": 8.99,
    "max": 20.0,
-   "bil": 31,
+   "bil": 30,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -928,29 +928,29 @@
    "median": 10.0,
    "min": 7.99,
    "max": 10.99,
-   "bil": 40,
+   "bil": 39,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
    "daerah": "Batang Padang",
    "median": 9.9,
-   "min": 9.0,
+   "min": 7.9,
    "max": 10.0,
-   "bil": 65,
+   "bil": 64,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
    "daerah": "Hilir Perak",
-   "median": 9.99,
+   "median": 9.59,
    "min": 7.0,
    "max": 11.9,
-   "bil": 100,
+   "bil": 99,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -960,7 +960,7 @@
    "max": 12.0,
    "bil": 116,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -968,19 +968,19 @@
    "median": 9.0,
    "min": 7.99,
    "max": 11.9,
-   "bil": 124,
+   "bil": 125,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
    "daerah": "Kinta",
    "median": 10.0,
-   "min": 8.49,
+   "min": 7.9,
    "max": 11.9,
-   "bil": 242,
+   "bil": 243,
    "premis": 20,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -988,9 +988,9 @@
    "median": 9.0,
    "min": 7.5,
    "max": 13.0,
-   "bil": 157,
+   "bil": 158,
    "premis": 14,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -998,9 +998,9 @@
    "median": 9.9,
    "min": 8.49,
    "max": 11.99,
-   "bil": 138,
+   "bil": 139,
    "premis": 13,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -1010,7 +1010,7 @@
    "max": 11.99,
    "bil": 135,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -1020,7 +1020,7 @@
    "max": 13.59,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -1030,7 +1030,7 @@
    "max": 10.0,
    "bil": 41,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 350,
@@ -1147,8 +1147,8 @@
    "daerah": "Bagan Datuk",
    "median": 32.0,
    "min": 25.99,
-   "max": 38.0,
-   "bil": 24,
+   "max": 34.0,
+   "bil": 23,
    "premis": 3,
    "tarikh_terkini": "2026-11-28"
   },
@@ -1158,9 +1158,9 @@
    "median": 33.0,
    "min": 22.99,
    "max": 37.99,
-   "bil": 52,
+   "bil": 51,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -1168,9 +1168,9 @@
    "median": 35.0,
    "min": 24.0,
    "max": 44.9,
-   "bil": 80,
+   "bil": 79,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -1178,9 +1178,9 @@
    "median": 33.9,
    "min": 21.0,
    "max": 44.99,
-   "bil": 104,
+   "bil": 103,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -1188,9 +1188,9 @@
    "median": 35.0,
    "min": 23.8,
    "max": 43.9,
-   "bil": 99,
+   "bil": 98,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -1198,39 +1198,39 @@
    "median": 32.0,
    "min": 19.99,
    "max": 41.9,
-   "bil": 257,
+   "bil": 256,
    "premis": 23,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Kuala Kangsar",
-   "median": 35.9,
+   "median": 35.95,
    "min": 28.5,
    "max": 44.9,
-   "bil": 63,
+   "bil": 66,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Larut, Matang & Selama",
-   "median": 34.0,
+   "median": 34.9,
    "min": 20.0,
    "max": 49.9,
-   "bil": 144,
+   "bil": 142,
    "premis": 16,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Manjung",
-   "median": 34.5,
+   "median": 34.0,
    "min": 24.99,
    "max": 49.9,
-   "bil": 76,
+   "bil": 74,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -1240,47 +1240,47 @@
    "max": 38.0,
    "bil": 31,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Perak Tengah",
-   "median": 29.59,
+   "median": 28.8,
    "min": 25.95,
    "max": 38.0,
-   "bil": 17,
+   "bil": 16,
    "premis": 3,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Bagan Datuk",
-   "median": 33.5,
+   "median": 33.99,
    "min": 28.0,
    "max": 33.99,
-   "bil": 8,
+   "bil": 7,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Batang Padang",
    "median": 34.99,
    "min": 30.0,
-   "max": 50.0,
+   "max": 42.0,
    "bil": 47,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Hilir Perak",
    "median": 34.9,
-   "min": 25.0,
+   "min": 30.0,
    "max": 40.0,
    "bil": 61,
    "premis": 6,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -1288,9 +1288,9 @@
    "median": 35.99,
    "min": 26.99,
    "max": 49.0,
-   "bil": 50,
+   "bil": 51,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -1300,17 +1300,17 @@
    "max": 48.0,
    "bil": 57,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Kinta",
    "median": 34.99,
    "min": 25.0,
-   "max": 49.8,
-   "bil": 241,
+   "max": 50.0,
+   "bil": 244,
    "premis": 22,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -1318,9 +1318,9 @@
    "median": 37.9,
    "min": 32.0,
    "max": 46.0,
-   "bil": 32,
+   "bil": 31,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -1330,7 +1330,7 @@
    "max": 59.9,
    "bil": 90,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -1340,7 +1340,7 @@
    "max": 45.0,
    "bil": 85,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -1350,17 +1350,17 @@
    "max": 48.0,
    "bil": 39,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Perak Tengah",
    "median": 33.99,
    "min": 28.0,
-   "max": 38.0,
-   "bil": 20,
+   "max": 39.99,
+   "bil": 21,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 849,
@@ -1735,12 +1735,12 @@
   {
    "kod": 1436,
    "daerah": "Bagan Datuk",
-   "median": 12.0,
-   "min": 11.99,
+   "median": 11.99,
+   "min": 11.0,
    "max": 16.0,
    "bil": 30,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1750,27 +1750,27 @@
    "max": 20.0,
    "bil": 59,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Hilir Perak",
-   "median": 13.99,
+   "median": 14.0,
    "min": 5.99,
    "max": 19.9,
-   "bil": 88,
+   "bil": 87,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Hulu Perak",
-   "median": 16.0,
+   "median": 16.99,
    "min": 6.99,
    "max": 19.0,
-   "bil": 61,
+   "bil": 60,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1780,7 +1780,7 @@
    "max": 19.9,
    "bil": 112,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1788,9 +1788,9 @@
    "median": 15.99,
    "min": 7.99,
    "max": 24.0,
-   "bil": 254,
+   "bil": 253,
    "premis": 23,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1798,9 +1798,9 @@
    "median": 16.0,
    "min": 10.9,
    "max": 22.9,
-   "bil": 102,
+   "bil": 104,
    "premis": 12,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1810,7 +1810,7 @@
    "max": 22.9,
    "bil": 148,
    "premis": 14,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1818,9 +1818,9 @@
    "median": 15.0,
    "min": 5.99,
    "max": 18.9,
-   "bil": 130,
+   "bil": 126,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -1828,19 +1828,19 @@
    "median": 18.0,
    "min": 11.99,
    "max": 22.9,
-   "bil": 32,
+   "bil": 31,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Perak Tengah",
-   "median": 12.59,
+   "median": 12.29,
    "min": 9.99,
    "max": 18.0,
-   "bil": 33,
+   "bil": 32,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1437,
@@ -2075,22 +2075,22 @@
   {
    "kod": 1475,
    "daerah": "Kerian",
-   "median": 40.0,
+   "median": 42.5,
    "min": 35.0,
    "max": 55.0,
-   "bil": 19,
+   "bil": 20,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1475,
    "daerah": "Kinta",
    "median": 45.0,
-   "min": 26.0,
+   "min": 24.0,
    "max": 75.0,
-   "bil": 59,
+   "bil": 60,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1475,
@@ -2105,10 +2105,10 @@
   {
    "kod": 1475,
    "daerah": "Larut, Matang & Selama",
-   "median": 45.0,
-   "min": 40.0,
+   "median": 50.0,
+   "min": 50.0,
    "max": 50.0,
-   "bil": 2,
+   "bil": 1,
    "premis": 1,
    "tarikh_terkini": "2026-11-21"
   },
@@ -2148,18 +2148,18 @@
    "median": 16.0,
    "min": 15.0,
    "max": 18.0,
-   "bil": 42,
+   "bil": 43,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "daerah": "Hilir Perak",
-   "median": 17.45,
+   "median": 15.99,
    "min": 15.99,
-   "max": 18.9,
-   "bil": 2,
-   "premis": 2,
+   "max": 15.99,
+   "bil": 1,
+   "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
   {
@@ -2168,9 +2168,9 @@
    "median": 12.9,
    "min": 9.99,
    "max": 20.0,
-   "bil": 56,
+   "bil": 54,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -2178,9 +2178,9 @@
    "median": 14.0,
    "min": 8.59,
    "max": 18.0,
-   "bil": 109,
+   "bil": 108,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -2190,7 +2190,7 @@
    "max": 20.9,
    "bil": 154,
    "premis": 17,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -2198,9 +2198,9 @@
    "median": 15.0,
    "min": 9.9,
    "max": 18.5,
-   "bil": 40,
+   "bil": 41,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -2215,12 +2215,12 @@
   {
    "kod": 1476,
    "daerah": "Manjung",
-   "median": 15.0,
+   "median": 15.9,
    "min": 8.99,
    "max": 20.9,
-   "bil": 75,
+   "bil": 74,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -2228,19 +2228,19 @@
    "median": 16.0,
    "min": 12.59,
    "max": 20.9,
-   "bil": 25,
+   "bil": 26,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "daerah": "Perak Tengah",
-   "median": 12.99,
-   "min": 11.0,
+   "median": 11.99,
+   "min": 10.99,
    "max": 17.0,
-   "bil": 10,
+   "bil": 11,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -2248,19 +2248,19 @@
    "median": 16.99,
    "min": 9.99,
    "max": 19.99,
-   "bil": 25,
+   "bil": 23,
    "premis": 3,
    "tarikh_terkini": "2026-11-30"
   },
   {
    "kod": 1477,
    "daerah": "Batang Padang",
-   "median": 19.9,
+   "median": 20.0,
    "min": 13.9,
    "max": 25.0,
    "bil": 43,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -2270,7 +2270,7 @@
    "max": 23.9,
    "bil": 66,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -2278,9 +2278,9 @@
    "median": 16.0,
    "min": 11.99,
    "max": 23.9,
-   "bil": 97,
+   "bil": 93,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -2288,29 +2288,29 @@
    "median": 16.0,
    "min": 11.59,
    "max": 22.0,
-   "bil": 100,
+   "bil": 97,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Kinta",
-   "median": 17.0,
+   "median": 17.99,
    "min": 10.99,
    "max": 29.9,
-   "bil": 237,
+   "bil": 230,
    "premis": 23,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Kuala Kangsar",
    "median": 18.0,
-   "min": 8.99,
+   "min": 11.9,
    "max": 24.0,
-   "bil": 141,
+   "bil": 138,
    "premis": 13,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -2318,9 +2318,9 @@
    "median": 16.99,
    "min": 12.0,
    "max": 22.0,
-   "bil": 149,
+   "bil": 146,
    "premis": 17,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -2328,29 +2328,29 @@
    "median": 18.99,
    "min": 10.99,
    "max": 24.0,
-   "bil": 113,
+   "bil": 112,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Muallim",
-   "median": 20.0,
+   "median": 19.8,
    "min": 12.59,
    "max": 24.0,
-   "bil": 31,
+   "bil": 32,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Perak Tengah",
    "median": 16.99,
    "min": 9.99,
-   "max": 20.0,
+   "max": 21.99,
    "bil": 20,
    "premis": 3,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1545,
@@ -2578,9 +2578,9 @@
    "median": 31.99,
    "min": 27.99,
    "max": 35.99,
-   "bil": 26,
+   "bil": 25,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2590,7 +2590,7 @@
    "max": 37.9,
    "bil": 65,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2598,9 +2598,9 @@
    "median": 29.99,
    "min": 24.0,
    "max": 39.9,
-   "bil": 93,
+   "bil": 92,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2610,7 +2610,7 @@
    "max": 45.99,
    "bil": 124,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2618,19 +2618,19 @@
    "median": 30.0,
    "min": 25.0,
    "max": 38.9,
-   "bil": 109,
+   "bil": 108,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
    "daerah": "Kinta",
    "median": 30.0,
    "min": 23.1,
-   "max": 42.9,
-   "bil": 270,
+   "max": 39.9,
+   "bil": 268,
    "premis": 24,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2638,9 +2638,9 @@
    "median": 29.0,
    "min": 20.99,
    "max": 39.9,
-   "bil": 129,
+   "bil": 128,
    "premis": 13,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2650,7 +2650,7 @@
    "max": 39.9,
    "bil": 141,
    "premis": 16,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2658,9 +2658,9 @@
    "median": 29.99,
    "min": 24.99,
    "max": 37.99,
-   "bil": 107,
+   "bil": 106,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2670,7 +2670,7 @@
    "max": 39.9,
    "bil": 38,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -2678,9 +2678,9 @@
    "median": 28.0,
    "min": 24.99,
    "max": 39.99,
-   "bil": 29,
+   "bil": 28,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1562,
@@ -3050,17 +3050,17 @@
    "max": 32.99,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Hulu Perak",
    "median": 31.9,
-   "min": 25.0,
+   "min": 19.0,
    "max": 38.59,
-   "bil": 50,
+   "bil": 52,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -3068,9 +3068,9 @@
    "median": 30.9,
    "min": 18.2,
    "max": 37.9,
-   "bil": 110,
+   "bil": 109,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -3080,7 +3080,7 @@
    "max": 41.59,
    "bil": 172,
    "premis": 19,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -3088,9 +3088,9 @@
    "median": 32.99,
    "min": 19.9,
    "max": 34.9,
-   "bil": 60,
-   "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "bil": 61,
+   "premis": 10,
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -3098,19 +3098,19 @@
    "median": 27.99,
    "min": 16.0,
    "max": 35.59,
-   "bil": 80,
+   "bil": 82,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Manjung",
-   "median": 30.0,
+   "median": 29.0,
    "min": 24.0,
    "max": 32.0,
-   "bil": 45,
+   "bil": 46,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -3128,7 +3128,7 @@
    "median": 30.0,
    "min": 28.0,
    "max": 30.99,
-   "bil": 16,
+   "bil": 15,
    "premis": 2,
    "tarikh_terkini": "2026-11-30"
   },
@@ -3188,9 +3188,9 @@
    "median": 17.0,
    "min": 15.0,
    "max": 18.0,
-   "bil": 25,
+   "bil": 24,
    "premis": 3,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3198,9 +3198,9 @@
    "median": 18.0,
    "min": 14.0,
    "max": 20.0,
-   "bil": 29,
+   "bil": 28,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3210,7 +3210,7 @@
    "max": 18.0,
    "bil": 65,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3220,17 +3220,17 @@
    "max": 18.0,
    "bil": 70,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
    "daerah": "Kinta",
-   "median": 16.6,
+   "median": 17.0,
    "min": 14.99,
    "max": 20.0,
-   "bil": 105,
+   "bil": 107,
    "premis": 12,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3240,7 +3240,7 @@
    "max": 22.0,
    "bil": 57,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3248,9 +3248,9 @@
    "median": 18.0,
    "min": 13.5,
    "max": 20.0,
-   "bil": 65,
+   "bil": 62,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3258,9 +3258,9 @@
    "median": 15.0,
    "min": 12.99,
    "max": 21.0,
-   "bil": 81,
+   "bil": 78,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3270,7 +3270,7 @@
    "max": 22.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -3278,9 +3278,9 @@
    "median": 20.0,
    "min": 20.0,
    "max": 20.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -3290,7 +3290,7 @@
    "max": 10.99,
    "bil": 15,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -3300,7 +3300,7 @@
    "max": 18.0,
    "bil": 61,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -3308,19 +3308,19 @@
    "median": 11.0,
    "min": 8.0,
    "max": 16.9,
-   "bil": 77,
+   "bil": 76,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Hulu Perak",
-   "median": 11.99,
+   "median": 12.0,
    "min": 8.9,
    "max": 16.9,
-   "bil": 121,
+   "bil": 120,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -3328,39 +3328,39 @@
    "median": 10.99,
    "min": 7.0,
    "max": 17.9,
-   "bil": 126,
+   "bil": 124,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Kinta",
-   "median": 11.0,
+   "median": 11.59,
    "min": 6.0,
    "max": 16.99,
-   "bil": 243,
+   "bil": 242,
    "premis": 22,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Kuala Kangsar",
-   "median": 11.99,
+   "median": 12.0,
    "min": 8.0,
    "max": 16.0,
-   "bil": 153,
+   "bil": 152,
    "premis": 13,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Larut, Matang & Selama",
-   "median": 10.99,
-   "min": 7.99,
+   "median": 11.0,
+   "min": 8.0,
    "max": 21.9,
-   "bil": 169,
+   "bil": 167,
    "premis": 17,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -3368,39 +3368,39 @@
    "median": 12.9,
    "min": 7.0,
    "max": 15.9,
-   "bil": 131,
+   "bil": 132,
    "premis": 12,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Muallim",
-   "median": 14.5,
+   "median": 14.0,
    "min": 7.59,
    "max": 18.0,
-   "bil": 38,
+   "bil": 37,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Perak Tengah",
-   "median": 10.59,
+   "median": 10.99,
    "min": 7.95,
    "max": 28.0,
-   "bil": 36,
+   "bil": 35,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Bagan Datuk",
-   "median": 11.99,
+   "median": 11.5,
    "min": 6.99,
    "max": 16.0,
    "bil": 33,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3410,7 +3410,7 @@
    "max": 18.0,
    "bil": 64,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3418,19 +3418,19 @@
    "median": 11.99,
    "min": 9.0,
    "max": 16.9,
-   "bil": 91,
+   "bil": 89,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Hulu Perak",
    "median": 12.0,
    "min": 5.99,
-   "max": 16.0,
-   "bil": 122,
+   "max": 16.9,
+   "bil": 121,
    "premis": 10,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3440,7 +3440,7 @@
    "max": 16.9,
    "bil": 121,
    "premis": 9,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3448,9 +3448,9 @@
    "median": 13.8,
    "min": 7.99,
    "max": 18.0,
-   "bil": 264,
+   "bil": 263,
    "premis": 22,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3458,9 +3458,9 @@
    "median": 13.99,
    "min": 8.99,
    "max": 17.9,
-   "bil": 157,
+   "bil": 156,
    "premis": 14,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3468,9 +3468,9 @@
    "median": 12.0,
    "min": 9.0,
    "max": 16.9,
-   "bil": 163,
+   "bil": 160,
    "premis": 18,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3480,7 +3480,7 @@
    "max": 16.0,
    "bil": 131,
    "premis": 11,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3490,7 +3490,7 @@
    "max": 18.0,
    "bil": 41,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -3500,7 +3500,7 @@
    "max": 16.0,
    "bil": 36,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   }
  ],
  "bandar": [
@@ -3742,9 +3742,9 @@
    "median": 10.0,
    "min": 7.99,
    "max": 12.0,
-   "bil": 26,
+   "bil": 25,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3755,7 +3755,7 @@
    "max": 13.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3763,10 +3763,10 @@
    "bandar": "SUNGKAI",
    "median": 12.0,
    "min": 12.0,
-   "max": 12.0,
+   "max": 13.0,
    "bil": 7,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3777,7 +3777,7 @@
    "max": 9.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3785,10 +3785,10 @@
    "bandar": "LANGKAP",
    "median": 7.99,
    "min": 7.99,
-   "max": 7.99,
+   "max": 8.99,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3797,9 +3797,9 @@
    "median": 9.99,
    "min": 7.89,
    "max": 12.0,
-   "bil": 59,
+   "bil": 60,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3810,7 +3810,7 @@
    "max": 12.0,
    "bil": 18,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3821,7 +3821,7 @@
    "max": 11.0,
    "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3830,7 +3830,7 @@
    "median": 12.0,
    "min": 10.0,
    "max": 12.0,
-   "bil": 7,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -3840,21 +3840,21 @@
    "bandar": "BAGAN SERAI",
    "median": 7.99,
    "min": 7.99,
-   "max": 8.99,
+   "max": 9.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
    "daerah": "Kerian",
    "bandar": "KERIAN SENTRAL MALL",
    "median": 8.49,
-   "min": 8.49,
+   "min": 7.49,
    "max": 8.49,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3865,7 +3865,7 @@
    "max": 12.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3876,7 +3876,7 @@
    "max": 12.0,
    "bil": 38,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3887,29 +3887,29 @@
    "max": 13.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
    "daerah": "Kinta",
    "bandar": "GOPENG",
-   "median": 12.0,
+   "median": 10.0,
    "min": 10.0,
    "max": 12.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
    "daerah": "Kinta",
    "bandar": "IPOH",
-   "median": 9.49,
+   "median": 9.99,
    "min": 5.99,
    "max": 16.0,
    "bil": 97,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3918,7 +3918,7 @@
    "median": 7.89,
    "min": 7.89,
    "max": 7.89,
-   "bil": 14,
+   "bil": 13,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -3942,7 +3942,7 @@
    "max": 12.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3950,10 +3950,10 @@
    "bandar": "KUALA KANGSAR",
    "median": 10.0,
    "min": 8.0,
-   "max": 12.9,
-   "bil": 20,
+   "max": 13.9,
+   "bil": 21,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3986,7 +3986,7 @@
    "max": 12.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -3997,7 +3997,7 @@
    "max": 10.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4019,7 +4019,7 @@
    "max": 13.0,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4028,9 +4028,9 @@
    "median": 8.0,
    "min": 7.0,
    "max": 10.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-27"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4039,7 +4039,7 @@
    "median": 10.0,
    "min": 10.0,
    "max": 10.0,
-   "bil": 12,
+   "bil": 11,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -4050,9 +4050,9 @@
    "median": 10.0,
    "min": 7.0,
    "max": 11.9,
-   "bil": 27,
+   "bil": 28,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4061,7 +4061,7 @@
    "median": 10.0,
    "min": 9.0,
    "max": 12.0,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -4072,9 +4072,9 @@
    "median": 10.9,
    "min": 7.9,
    "max": 12.0,
-   "bil": 41,
+   "bil": 40,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4085,7 +4085,7 @@
    "max": 7.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4096,7 +4096,7 @@
    "max": 12.0,
    "bil": 26,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
@@ -4107,16 +4107,16 @@
    "max": 14.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 47,
    "daerah": "Perak Tengah",
    "bandar": "PARIT",
-   "median": 10.0,
-   "min": 8.0,
+   "median": 11.0,
+   "min": 10.0,
    "max": 14.0,
-   "bil": 5,
+   "bil": 4,
    "premis": 1,
    "tarikh_terkini": "2026-11-22"
   },
@@ -4283,29 +4283,29 @@
    "max": 16.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Hilir Perak",
    "bandar": "LANGKAP",
    "median": 13.99,
-   "min": 13.99,
+   "min": 12.99,
    "max": 13.99,
-   "bil": 9,
+   "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Hilir Perak",
    "bandar": "TELUK INTAN",
-   "median": 13.0,
+   "median": 14.0,
    "min": 8.0,
    "max": 16.0,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4316,7 +4316,7 @@
    "max": 16.0,
    "bil": 7,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4327,7 +4327,7 @@
    "max": 16.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4338,7 +4338,7 @@
    "max": 18.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4346,10 +4346,10 @@
    "bandar": "KERIAN SENTRAL MALL",
    "median": 10.99,
    "min": 10.49,
-   "max": 10.99,
+   "max": 11.9,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4358,20 +4358,20 @@
    "median": 12.0,
    "min": 8.0,
    "max": 13.0,
-   "bil": 9,
+   "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Kerian",
    "bandar": "PARIT BUNTAR",
-   "median": 11.0,
+   "median": 10.5,
    "min": 7.0,
    "max": 12.0,
    "bil": 16,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4380,9 +4380,9 @@
    "median": 14.0,
    "min": 10.0,
    "max": 15.0,
-   "bil": 9,
+   "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4393,29 +4393,29 @@
    "max": 10.0,
    "bil": 6,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Kinta",
    "bandar": "IPOH",
-   "median": 12.45,
+   "median": 11.9,
    "min": 9.0,
    "max": 14.99,
-   "bil": 14,
+   "bil": 13,
    "premis": 4,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Kinta",
    "bandar": "TANJUNG RAMBUTAN",
-   "median": 12.0,
-   "min": 11.0,
+   "median": 11.5,
+   "min": 8.0,
    "max": 12.0,
-   "bil": 3,
+   "bil": 4,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4424,9 +4424,9 @@
    "median": 12.9,
    "min": 10.0,
    "max": 20.9,
-   "bil": 20,
+   "bil": 21,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4437,18 +4437,18 @@
    "max": 18.0,
    "bil": 6,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
    "daerah": "Kuala Kangsar",
    "bandar": "PADANG RENGAS",
    "median": 10.0,
-   "min": 7.0,
+   "min": 10.0,
    "max": 15.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4459,7 +4459,7 @@
    "max": 18.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4476,12 +4476,12 @@
    "kod": 55,
    "daerah": "Larut, Matang & Selama",
    "bandar": "KAMUNTING",
-   "median": 13.99,
+   "median": 13.79,
    "min": 11.99,
-   "max": 17.59,
-   "bil": 27,
+   "max": 17.0,
+   "bil": 26,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4489,10 +4489,10 @@
    "bandar": "MATANG",
    "median": 8.0,
    "min": 8.0,
-   "max": 11.0,
+   "max": 10.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4501,7 +4501,7 @@
    "median": 12.0,
    "min": 10.0,
    "max": 14.0,
-   "bil": 10,
+   "bil": 9,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -4512,9 +4512,9 @@
    "median": 14.0,
    "min": 8.0,
    "max": 19.9,
-   "bil": 34,
+   "bil": 35,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4534,9 +4534,9 @@
    "median": 13.0,
    "min": 10.0,
    "max": 15.0,
-   "bil": 7,
+   "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 55,
@@ -4553,12 +4553,12 @@
    "kod": 55,
    "daerah": "Manjung",
    "bandar": "SITIAWAN",
-   "median": 10.5,
-   "min": 7.0,
+   "median": 11.5,
+   "min": 8.0,
    "max": 14.0,
    "bil": 10,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 64,
@@ -4723,7 +4723,7 @@
    "max": 11.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -4734,7 +4734,7 @@
    "max": 5.99,
    "bil": 3,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -4751,12 +4751,12 @@
    "kod": 69,
    "daerah": "Kerian",
    "bandar": "PARIT BUNTAR",
-   "median": 11.79,
+   "median": 10.99,
    "min": 8.59,
    "max": 16.0,
-   "bil": 16,
+   "bil": 17,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -4765,9 +4765,9 @@
    "median": 11.99,
    "min": 9.99,
    "max": 13.9,
-   "bil": 30,
+   "bil": 27,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -4778,7 +4778,7 @@
    "max": 9.99,
    "bil": 6,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -4798,7 +4798,7 @@
    "median": 10.9,
    "min": 10.9,
    "max": 10.9,
-   "bil": 4,
+   "bil": 3,
    "premis": 1,
    "tarikh_terkini": "2026-11-25"
   },
@@ -4806,12 +4806,12 @@
    "kod": 69,
    "daerah": "Larut, Matang & Selama",
    "bandar": "KAMUNTING",
-   "median": 10.59,
+   "median": 9.59,
    "min": 8.59,
    "max": 13.59,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 69,
@@ -4861,10 +4861,10 @@
    "kod": 69,
    "daerah": "Manjung",
    "bandar": "SITIAWAN",
-   "median": 7.0,
+   "median": 4.0,
    "min": 4.0,
-   "max": 10.0,
-   "bil": 2,
+   "max": 4.0,
+   "bil": 1,
    "premis": 1,
    "tarikh_terkini": "2026-11-20"
   },
@@ -4883,12 +4883,12 @@
    "kod": 70,
    "daerah": "Bagan Datuk",
    "bandar": "HUTAN MELINTANG",
-   "median": 15.99,
+   "median": 16.0,
    "min": 12.99,
    "max": 17.0,
    "bil": 13,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4899,7 +4899,7 @@
    "max": 24.0,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-27"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4910,7 +4910,7 @@
    "max": 24.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4921,7 +4921,7 @@
    "max": 17.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4930,7 +4930,7 @@
    "median": 11.99,
    "min": 7.99,
    "max": 11.99,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-27"
   },
@@ -4938,12 +4938,12 @@
    "kod": 70,
    "daerah": "Hilir Perak",
    "bandar": "TELUK INTAN",
-   "median": 15.5,
+   "median": 16.0,
    "min": 10.5,
    "max": 19.9,
-   "bil": 50,
+   "bil": 49,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4954,7 +4954,7 @@
    "max": 19.99,
    "bil": 24,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4965,7 +4965,7 @@
    "max": 18.0,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4976,18 +4976,18 @@
    "max": 17.0,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Kerian",
    "bandar": "BAGAN SERAI",
    "median": 11.59,
-   "min": 10.59,
+   "min": 11.59,
    "max": 13.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -4998,7 +4998,7 @@
    "max": 14.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5006,8 +5006,8 @@
    "bandar": "KUALA KURAU",
    "median": 12.0,
    "min": 10.0,
-   "max": 16.0,
-   "bil": 6,
+   "max": 14.0,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-28"
   },
@@ -5015,23 +5015,23 @@
    "kod": 70,
    "daerah": "Kerian",
    "bandar": "PARIT BUNTAR",
-   "median": 15.0,
+   "median": 14.5,
    "min": 7.99,
    "max": 18.9,
-   "bil": 37,
+   "bil": 36,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Kinta",
    "bandar": "BATU GAJAH",
-   "median": 19.5,
+   "median": 20.0,
    "min": 18.0,
-   "max": 22.0,
+   "max": 23.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5042,7 +5042,7 @@
    "max": 20.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5051,9 +5051,9 @@
    "median": 17.9,
    "min": 8.9,
    "max": 29.9,
-   "bil": 97,
+   "bil": 93,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5086,16 +5086,16 @@
    "max": 18.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Kuala Kangsar",
    "bandar": "KUALA KANGSAR",
-   "median": 17.0,
+   "median": 16.5,
    "min": 15.9,
    "max": 20.0,
-   "bil": 18,
+   "bil": 16,
    "premis": 2,
    "tarikh_terkini": "2026-11-29"
   },
@@ -5106,7 +5106,7 @@
    "median": 19.0,
    "min": 17.0,
    "max": 20.0,
-   "bil": 7,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -5127,10 +5127,10 @@
    "bandar": "SUNGAI SIPUT",
    "median": 18.0,
    "min": 16.0,
-   "max": 20.0,
+   "max": 24.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5139,7 +5139,7 @@
    "median": 15.9,
    "min": 15.9,
    "max": 19.9,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-26"
   },
@@ -5163,7 +5163,7 @@
    "max": 20.0,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5172,7 +5172,7 @@
    "median": 15.0,
    "min": 15.0,
    "max": 15.0,
-   "bil": 3,
+   "bil": 2,
    "premis": 1,
    "tarikh_terkini": "2026-11-21"
   },
@@ -5185,7 +5185,7 @@
    "max": 18.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5196,7 +5196,7 @@
    "max": 29.9,
    "bil": 26,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5207,7 +5207,7 @@
    "max": 20.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5216,18 +5216,18 @@
    "median": 18.99,
    "min": 16.0,
    "max": 25.9,
-   "bil": 28,
+   "bil": 27,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
    "daerah": "Manjung",
    "bandar": "SETIAWAN",
    "median": 19.99,
-   "min": 9.99,
+   "min": 10.99,
    "max": 20.99,
-   "bil": 11,
+   "bil": 10,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -5236,9 +5236,9 @@
    "daerah": "Manjung",
    "bandar": "SITIAWAN",
    "median": 18.0,
-   "min": 15.0,
+   "min": 16.0,
    "max": 20.0,
-   "bil": 14,
+   "bil": 12,
    "premis": 2,
    "tarikh_terkini": "2026-11-30"
   },
@@ -5251,7 +5251,7 @@
    "max": 24.0,
    "bil": 19,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
@@ -5262,18 +5262,18 @@
    "max": 20.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
    "daerah": "Bagan Datuk",
    "bandar": "HUTAN MELINTANG",
-   "median": 10.0,
+   "median": 9.5,
    "min": 7.99,
    "max": 10.0,
-   "bil": 27,
+   "bil": 26,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5282,7 +5282,7 @@
    "median": 9.5,
    "min": 9.5,
    "max": 9.5,
-   "bil": 13,
+   "bil": 12,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -5295,7 +5295,7 @@
    "max": 9.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5306,7 +5306,7 @@
    "max": 9.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5317,7 +5317,7 @@
    "max": 11.59,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5326,9 +5326,9 @@
    "median": 8.49,
    "min": 7.0,
    "max": 10.99,
-   "bil": 70,
+   "bil": 69,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5339,7 +5339,7 @@
    "max": 9.99,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5350,7 +5350,7 @@
    "max": 10.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5370,9 +5370,9 @@
    "median": 10.99,
    "min": 9.59,
    "max": 10.99,
-   "bil": 13,
+   "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5383,7 +5383,7 @@
    "max": 11.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5394,7 +5394,7 @@
    "max": 9.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5405,7 +5405,7 @@
    "max": 10.59,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5416,7 +5416,7 @@
    "max": 11.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5427,7 +5427,7 @@
    "max": 9.5,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5436,9 +5436,9 @@
    "median": 10.0,
    "min": 8.49,
    "max": 11.59,
-   "bil": 82,
+   "bil": 81,
    "premis": 6,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5447,9 +5447,9 @@
    "median": 8.49,
    "min": 8.49,
    "max": 8.49,
-   "bil": 5,
+   "bil": 6,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5471,7 +5471,7 @@
    "max": 10.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5482,7 +5482,7 @@
    "max": 9.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5493,7 +5493,7 @@
    "max": 13.0,
    "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5504,7 +5504,7 @@
    "max": 9.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5513,9 +5513,9 @@
    "median": 10.0,
    "min": 10.0,
    "max": 10.0,
-   "bil": 10,
+   "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5526,7 +5526,7 @@
    "max": 10.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5537,7 +5537,7 @@
    "max": 10.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5548,7 +5548,7 @@
    "max": 11.99,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5559,7 +5559,7 @@
    "max": 10.0,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5568,7 +5568,7 @@
    "median": 7.0,
    "min": 7.0,
    "max": 7.0,
-   "bil": 14,
+   "bil": 13,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -5581,7 +5581,7 @@
    "max": 10.0,
    "bil": 26,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5592,7 +5592,7 @@
    "max": 11.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5603,7 +5603,7 @@
    "max": 11.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5614,7 +5614,7 @@
    "max": 13.59,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
@@ -5625,7 +5625,7 @@
    "max": 10.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 350,
@@ -6007,8 +6007,8 @@
    "bandar": "HUTAN MELINTANG",
    "median": 32.99,
    "min": 26.99,
-   "max": 38.0,
-   "bil": 17,
+   "max": 34.0,
+   "bil": 16,
    "premis": 2,
    "tarikh_terkini": "2026-11-28"
   },
@@ -6019,7 +6019,7 @@
    "median": 33.0,
    "min": 30.0,
    "max": 33.0,
-   "bil": 11,
+   "bil": 10,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -6028,11 +6028,11 @@
    "daerah": "Batang Padang",
    "bandar": "SUNGKAI",
    "median": 28.0,
-   "min": 28.0,
+   "min": 27.0,
    "max": 28.0,
-   "bil": 2,
+   "bil": 3,
    "premis": 1,
-   "tarikh_terkini": "2026-11-22"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6043,7 +6043,7 @@
    "max": 37.99,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6051,8 +6051,8 @@
    "bandar": "LANGKAP",
    "median": 27.99,
    "min": 27.99,
-   "max": 32.99,
-   "bil": 7,
+   "max": 27.99,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-25"
   },
@@ -6063,9 +6063,9 @@
    "median": 35.0,
    "min": 24.0,
    "max": 44.9,
-   "bil": 56,
+   "bil": 57,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6076,7 +6076,7 @@
    "max": 44.99,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6093,12 +6093,12 @@
    "kod": 845,
    "daerah": "Hulu Perak",
    "bandar": "PENGKALAN HULU",
-   "median": 33.5,
+   "median": 34.0,
    "min": 30.0,
    "max": 37.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6107,7 +6107,7 @@
    "median": 32.99,
    "min": 32.99,
    "max": 32.99,
-   "bil": 6,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -6118,7 +6118,7 @@
    "median": 41.9,
    "min": 41.9,
    "max": 41.9,
-   "bil": 14,
+   "bil": 13,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -6137,23 +6137,23 @@
    "kod": 845,
    "daerah": "Kerian",
    "bandar": "PARIT BUNTAR",
-   "median": 33.59,
+   "median": 34.0,
    "min": 26.99,
    "max": 38.9,
-   "bil": 34,
+   "bil": 35,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Kinta",
    "bandar": "BATU GAJAH",
-   "median": 30.0,
+   "median": 31.0,
    "min": 24.0,
    "max": 35.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6164,7 +6164,7 @@
    "max": 32.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6175,7 +6175,7 @@
    "max": 41.9,
    "bil": 99,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6208,29 +6208,29 @@
    "max": 30.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Kuala Kangsar",
    "bandar": "KUALA KANGSAR",
-   "median": 32.0,
+   "median": 33.0,
    "min": 32.0,
    "max": 36.0,
-   "bil": 11,
+   "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Kuala Kangsar",
    "bandar": "MANONG",
-   "median": 35.5,
+   "median": 36.0,
    "min": 33.0,
    "max": 38.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6241,7 +6241,7 @@
    "max": 38.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6252,7 +6252,7 @@
    "max": 44.9,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6272,9 +6272,9 @@
    "median": 36.0,
    "min": 26.59,
    "max": 38.99,
-   "bil": 35,
+   "bil": 34,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6285,7 +6285,7 @@
    "max": 28.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6296,7 +6296,7 @@
    "max": 33.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6307,16 +6307,16 @@
    "max": 49.9,
    "bil": 40,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Manjung",
    "bandar": "AYER TAWAR",
-   "median": 29.0,
+   "median": 29.5,
    "min": 26.0,
    "max": 34.0,
-   "bil": 11,
+   "bil": 10,
    "premis": 1,
    "tarikh_terkini": "2026-11-27"
   },
@@ -6325,11 +6325,11 @@
    "daerah": "Manjung",
    "bandar": "SERI MANJUNG",
    "median": 36.0,
-   "min": 32.0,
+   "min": 28.0,
    "max": 49.9,
-   "bil": 24,
+   "bil": 22,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6340,7 +6340,7 @@
    "max": 40.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
@@ -6351,18 +6351,18 @@
    "max": 38.0,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 845,
    "daerah": "Perak Tengah",
    "bandar": "PARIT",
-   "median": 35.0,
+   "median": 31.5,
    "min": 28.0,
    "max": 38.0,
    "bil": 6,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6371,7 +6371,7 @@
    "median": 32.0,
    "min": 28.0,
    "max": 33.0,
-   "bil": 4,
+   "bil": 3,
    "premis": 1,
    "tarikh_terkini": "2026-11-22"
   },
@@ -6390,10 +6390,10 @@
    "kod": 847,
    "daerah": "Batang Padang",
    "bandar": "SUNGKAI",
-   "median": 34.0,
+   "median": 32.0,
    "min": 30.0,
    "max": 36.0,
-   "bil": 6,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -6404,9 +6404,9 @@
    "median": 34.99,
    "min": 34.99,
    "max": 37.9,
-   "bil": 12,
+   "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6415,7 +6415,7 @@
    "median": 33.99,
    "min": 33.99,
    "max": 33.99,
-   "bil": 8,
+   "bil": 7,
    "premis": 1,
    "tarikh_terkini": "2026-11-25"
   },
@@ -6424,11 +6424,11 @@
    "daerah": "Hilir Perak",
    "bandar": "TELUK INTAN",
    "median": 37.9,
-   "min": 25.0,
+   "min": 30.0,
    "max": 40.0,
-   "bil": 39,
+   "bil": 40,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6437,9 +6437,9 @@
    "median": 45.0,
    "min": 34.99,
    "max": 49.0,
-   "bil": 11,
+   "bil": 12,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6472,18 +6472,18 @@
    "max": 33.99,
    "bil": 6,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Kerian",
    "bandar": "KERIAN SENTRAL MALL",
-   "median": 38.4,
+   "median": 37.9,
    "min": 37.9,
    "max": 38.9,
-   "bil": 10,
+   "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6503,7 +6503,7 @@
    "median": 33.99,
    "min": 33.99,
    "max": 38.0,
-   "bil": 14,
+   "bil": 13,
    "premis": 2,
    "tarikh_terkini": "2026-11-30"
   },
@@ -6516,7 +6516,7 @@
    "max": 40.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6524,10 +6524,10 @@
    "bandar": "GOPENG",
    "median": 38.0,
    "min": 30.0,
-   "max": 40.0,
+   "max": 38.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6535,21 +6535,21 @@
    "bandar": "IPOH",
    "median": 38.9,
    "min": 25.0,
-   "max": 49.8,
-   "bil": 86,
+   "max": 50.0,
+   "bil": 87,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Kinta",
    "bandar": "PENGKALAN",
    "median": 34.99,
-   "min": 34.99,
+   "min": 31.99,
    "max": 34.99,
-   "bil": 7,
+   "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6571,7 +6571,7 @@
    "max": 33.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6602,7 +6602,7 @@
    "median": 37.9,
    "min": 37.9,
    "max": 37.9,
-   "bil": 6,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -6626,7 +6626,7 @@
    "max": 44.0,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6637,7 +6637,7 @@
    "max": 32.0,
    "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6646,20 +6646,20 @@
    "median": 59.9,
    "min": 28.0,
    "max": 59.9,
-   "bil": 26,
+   "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "daerah": "Manjung",
    "bandar": "AYER TAWAR",
-   "median": 31.0,
-   "min": 30.0,
+   "median": 30.0,
+   "min": 29.0,
    "max": 34.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6668,9 +6668,9 @@
    "median": 38.0,
    "min": 28.0,
    "max": 39.9,
-   "bil": 16,
+   "bil": 17,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6679,7 +6679,7 @@
    "median": 29.9,
    "min": 29.9,
    "max": 29.99,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -6692,7 +6692,7 @@
    "max": 45.0,
    "bil": 20,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -6703,7 +6703,7 @@
    "max": 48.0,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
@@ -7392,22 +7392,22 @@
    "daerah": "Bagan Datuk",
    "bandar": "HUTAN MELINTANG",
    "median": 14.0,
-   "min": 11.99,
+   "min": 11.0,
    "max": 16.0,
    "bil": 21,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Batang Padang",
    "bandar": "BIDOR",
-   "median": 17.5,
+   "median": 17.0,
    "min": 16.0,
    "max": 20.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7418,18 +7418,18 @@
    "max": 17.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Batang Padang",
    "bandar": "TAPAH",
-   "median": 14.49,
+   "median": 14.99,
    "min": 13.99,
    "max": 15.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7440,7 +7440,7 @@
    "max": 15.99,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7451,7 +7451,7 @@
    "max": 17.99,
    "bil": 60,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7460,9 +7460,9 @@
    "median": 16.99,
    "min": 15.0,
    "max": 19.0,
-   "bil": 24,
+   "bil": 25,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7473,7 +7473,7 @@
    "max": 18.0,
    "bil": 7,
    "premis": 1,
-   "tarikh_terkini": "2026-11-25"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7481,10 +7481,10 @@
    "bandar": "BAGAN SERAI",
    "median": 11.59,
    "min": 10.99,
-   "max": 13.59,
+   "max": 11.59,
    "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7495,7 +7495,7 @@
    "max": 13.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7506,7 +7506,7 @@
    "max": 18.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7517,7 +7517,7 @@
    "max": 16.0,
    "bil": 39,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7528,7 +7528,7 @@
    "max": 22.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7539,18 +7539,18 @@
    "max": 22.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Kinta",
    "bandar": "IPOH",
    "median": 15.99,
-   "min": 9.99,
+   "min": 10.0,
    "max": 24.0,
-   "bil": 104,
+   "bil": 103,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7583,7 +7583,7 @@
    "max": 18.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7591,21 +7591,21 @@
    "bandar": "KUALA KANGSAR",
    "median": 16.0,
    "min": 10.9,
-   "max": 21.9,
+   "max": 22.9,
    "bil": 19,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Kuala Kangsar",
    "bandar": "MANONG",
-   "median": 16.5,
+   "median": 16.0,
    "min": 16.0,
    "max": 20.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7613,10 +7613,10 @@
    "bandar": "PADANG RENGAS",
    "median": 15.0,
    "min": 12.0,
-   "max": 15.0,
+   "max": 16.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7627,7 +7627,7 @@
    "max": 20.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7638,7 +7638,7 @@
    "max": 17.9,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7656,11 +7656,11 @@
    "daerah": "Larut, Matang & Selama",
    "bandar": "KAMUNTING",
    "median": 14.99,
-   "min": 9.99,
+   "min": 9.59,
    "max": 18.0,
    "bil": 35,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7668,10 +7668,10 @@
    "bandar": "MATANG",
    "median": 14.0,
    "min": 12.0,
-   "max": 15.0,
+   "max": 16.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7682,7 +7682,7 @@
    "max": 15.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7693,18 +7693,18 @@
    "max": 22.9,
    "bil": 37,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
    "daerah": "Manjung",
    "bandar": "AYER TAWAR",
    "median": 15.0,
-   "min": 11.0,
-   "max": 16.0,
+   "min": 13.0,
+   "max": 18.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7713,9 +7713,9 @@
    "median": 16.0,
    "min": 14.0,
    "max": 18.0,
-   "bil": 41,
+   "bil": 40,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7724,7 +7724,7 @@
    "median": 12.99,
    "min": 5.99,
    "max": 14.99,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -7733,11 +7733,11 @@
    "daerah": "Manjung",
    "bandar": "SITIAWAN",
    "median": 15.0,
-   "min": 13.0,
+   "min": 14.0,
    "max": 18.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7748,7 +7748,7 @@
    "max": 22.0,
    "bil": 26,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1436,
@@ -7759,7 +7759,7 @@
    "max": 18.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1437,
@@ -8282,10 +8282,10 @@
    "kod": 1475,
    "daerah": "Kerian",
    "bandar": "KUALA KURAU",
-   "median": 36.0,
+   "median": 38.0,
    "min": 35.0,
    "max": 45.0,
-   "bil": 11,
+   "bil": 10,
    "premis": 1,
    "tarikh_terkini": "2026-11-27"
   },
@@ -8294,11 +8294,11 @@
    "daerah": "Kerian",
    "bandar": "PARIT BUNTAR",
    "median": 55.0,
-   "min": 55.0,
+   "min": 46.0,
    "max": 55.0,
-   "bil": 2,
+   "bil": 3,
    "premis": 1,
-   "tarikh_terkini": "2026-11-22"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1475,
@@ -8307,9 +8307,9 @@
    "median": 36.0,
    "min": 36.0,
    "max": 36.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1475,
@@ -8318,20 +8318,20 @@
    "median": 47.9,
    "min": 35.0,
    "max": 75.0,
-   "bil": 47,
+   "bil": 46,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1475,
    "daerah": "Kinta",
    "bandar": "TANJUNG RAMBUTAN",
-   "median": 34.0,
-   "min": 26.0,
+   "median": 32.0,
+   "min": 24.0,
    "max": 38.0,
-   "bil": 8,
+   "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1475,
@@ -8359,10 +8359,10 @@
    "kod": 1475,
    "daerah": "Larut, Matang & Selama",
    "bandar": "SIMPANG",
-   "median": 45.0,
-   "min": 40.0,
+   "median": 50.0,
+   "min": 50.0,
    "max": 50.0,
-   "bil": 2,
+   "bil": 1,
    "premis": 1,
    "tarikh_terkini": "2026-11-21"
   },
@@ -8419,7 +8419,7 @@
    "max": 18.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8430,7 +8430,7 @@
    "max": 17.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8459,9 +8459,9 @@
    "daerah": "Hulu Perak",
    "bandar": "PENGKALAN HULU",
    "median": 16.0,
-   "min": 15.0,
+   "min": 16.0,
    "max": 17.0,
-   "bil": 6,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-28"
   },
@@ -8474,7 +8474,7 @@
    "max": 14.59,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8496,7 +8496,7 @@
    "max": 15.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8505,9 +8505,9 @@
    "median": 13.99,
    "min": 8.59,
    "max": 15.0,
-   "bil": 35,
+   "bil": 34,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8518,7 +8518,7 @@
    "max": 18.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8529,18 +8529,18 @@
    "max": 17.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "daerah": "Kinta",
    "bandar": "IPOH",
-   "median": 14.99,
+   "median": 14.79,
    "min": 10.9,
    "max": 20.0,
-   "bil": 53,
+   "bil": 54,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8558,11 +8558,11 @@
    "daerah": "Kinta",
    "bandar": "TANJUNG RAMBUTAN",
    "median": 16.0,
-   "min": 15.0,
+   "min": 13.0,
    "max": 18.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8581,10 +8581,10 @@
    "bandar": "SUNGAI SIPUT",
    "median": 16.0,
    "min": 12.0,
-   "max": 17.0,
+   "max": 16.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8601,32 +8601,32 @@
    "kod": 1476,
    "daerah": "Manjung",
    "bandar": "AYER TAWAR",
-   "median": 14.5,
+   "median": 15.0,
    "min": 10.0,
-   "max": 15.0,
-   "bil": 8,
+   "max": 16.0,
+   "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "daerah": "Manjung",
    "bandar": "SERI MANJUNG",
    "median": 17.9,
-   "min": 13.0,
+   "min": 14.0,
    "max": 17.9,
    "bil": 23,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "daerah": "Manjung",
    "bandar": "SETIAWAN",
-   "median": 10.49,
+   "median": 10.99,
    "min": 8.99,
    "max": 15.99,
-   "bil": 6,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-27"
   },
@@ -8637,9 +8637,9 @@
    "median": 14.0,
    "min": 12.0,
    "max": 17.0,
-   "bil": 18,
+   "bil": 17,
    "premis": 2,
-   "tarikh_terkini": "2026-11-27"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
@@ -8650,18 +8650,18 @@
    "max": 18.0,
    "bil": 23,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "daerah": "Perak Tengah",
    "bandar": "PARIT",
-   "median": 14.0,
+   "median": 15.0,
    "min": 11.0,
    "max": 17.0,
-   "bil": 3,
+   "bil": 4,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8670,7 +8670,7 @@
    "median": 17.0,
    "min": 15.99,
    "max": 19.99,
-   "bil": 21,
+   "bil": 19,
    "premis": 2,
    "tarikh_terkini": "2026-11-30"
   },
@@ -8683,7 +8683,7 @@
    "max": 24.0,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8694,7 +8694,7 @@
    "max": 22.0,
    "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8705,7 +8705,7 @@
    "max": 17.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8714,7 +8714,7 @@
    "median": 14.99,
    "min": 14.99,
    "max": 14.99,
-   "bil": 7,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -8722,12 +8722,12 @@
    "kod": 1477,
    "daerah": "Hilir Perak",
    "bandar": "TELUK INTAN",
-   "median": 16.49,
+   "median": 16.0,
    "min": 12.0,
    "max": 19.9,
    "bil": 44,
    "premis": 4,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8738,7 +8738,7 @@
    "max": 20.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8749,16 +8749,16 @@
    "max": 17.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Hulu Perak",
    "bandar": "PENGKALAN HULU",
-   "median": 16.0,
+   "median": 16.5,
    "min": 16.0,
    "max": 18.0,
-   "bil": 5,
+   "bil": 4,
    "premis": 1,
    "tarikh_terkini": "2026-11-22"
   },
@@ -8769,7 +8769,7 @@
    "median": 12.99,
    "min": 11.9,
    "max": 12.99,
-   "bil": 13,
+   "bil": 12,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -8782,16 +8782,16 @@
    "max": 16.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Kerian",
    "bandar": "KUALA KURAU",
-   "median": 17.0,
+   "median": 16.5,
    "min": 16.0,
    "max": 18.0,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -8802,20 +8802,20 @@
    "median": 14.99,
    "min": 11.59,
    "max": 22.0,
-   "bil": 29,
+   "bil": 27,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Kinta",
    "bandar": "BATU GAJAH",
-   "median": 20.0,
+   "median": 19.5,
    "min": 18.0,
    "max": 26.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8826,7 +8826,7 @@
    "max": 20.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8835,9 +8835,9 @@
    "median": 17.0,
    "min": 13.0,
    "max": 29.9,
-   "bil": 94,
+   "bil": 91,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8846,7 +8846,7 @@
    "median": 16.99,
    "min": 14.99,
    "max": 16.99,
-   "bil": 6,
+   "bil": 5,
    "premis": 1,
    "tarikh_terkini": "2026-11-28"
   },
@@ -8870,7 +8870,7 @@
    "max": 22.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8879,9 +8879,9 @@
    "median": 18.0,
    "min": 13.9,
    "max": 23.9,
-   "bil": 26,
+   "bil": 25,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8892,16 +8892,16 @@
    "max": 22.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Kuala Kangsar",
    "bandar": "PADANG RENGAS",
-   "median": 16.5,
+   "median": 15.0,
    "min": 14.0,
    "max": 22.0,
-   "bil": 8,
+   "bil": 7,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -8914,7 +8914,7 @@
    "max": 24.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8925,7 +8925,7 @@
    "max": 19.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8945,18 +8945,18 @@
    "median": 17.99,
    "min": 12.99,
    "max": 22.0,
-   "bil": 30,
+   "bil": 29,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Larut, Matang & Selama",
    "bandar": "MATANG",
    "median": 16.0,
-   "min": 12.0,
+   "min": 16.0,
    "max": 16.0,
-   "bil": 5,
+   "bil": 4,
    "premis": 1,
    "tarikh_terkini": "2026-11-26"
   },
@@ -8969,7 +8969,7 @@
    "max": 18.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8980,7 +8980,7 @@
    "max": 18.0,
    "bil": 36,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -8988,30 +8988,30 @@
    "bandar": "AYER TAWAR",
    "median": 18.0,
    "min": 16.0,
-   "max": 19.0,
+   "max": 20.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Manjung",
    "bandar": "SERI MANJUNG",
-   "median": 20.0,
+   "median": 22.0,
    "min": 16.0,
    "max": 24.0,
    "bil": 41,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
    "daerah": "Manjung",
    "bandar": "SETIAWAN",
-   "median": 17.99,
+   "median": 19.49,
    "min": 17.99,
    "max": 21.99,
-   "bil": 7,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -9024,7 +9024,7 @@
    "max": 24.0,
    "bil": 21,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -9033,9 +9033,9 @@
    "median": 20.0,
    "min": 12.59,
    "max": 24.0,
-   "bil": 21,
+   "bil": 22,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
@@ -9046,7 +9046,7 @@
    "max": 20.0,
    "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1545,
@@ -9442,7 +9442,7 @@
    "max": 34.99,
    "bil": 17,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9453,7 +9453,7 @@
    "max": 36.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9464,7 +9464,7 @@
    "max": 34.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9475,7 +9475,7 @@
    "max": 28.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9486,7 +9486,7 @@
    "max": 31.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9495,9 +9495,9 @@
    "median": 28.99,
    "min": 24.0,
    "max": 36.0,
-   "bil": 60,
+   "bil": 59,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9508,18 +9508,18 @@
    "max": 32.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
    "daerah": "Hulu Perak",
    "bandar": "LENGGONG",
-   "median": 31.0,
+   "median": 30.0,
    "min": 26.0,
    "max": 33.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9530,7 +9530,7 @@
    "max": 33.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9541,7 +9541,7 @@
    "max": 36.99,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9552,7 +9552,7 @@
    "max": 31.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9560,10 +9560,10 @@
    "bandar": "KUALA KURAU",
    "median": 30.0,
    "min": 25.0,
-   "max": 38.0,
+   "max": 30.0,
    "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9572,9 +9572,9 @@
    "median": 32.99,
    "min": 26.0,
    "max": 36.9,
-   "bil": 36,
+   "bil": 35,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9585,7 +9585,7 @@
    "max": 32.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9596,18 +9596,18 @@
    "max": 32.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
    "daerah": "Kinta",
    "bandar": "IPOH",
-   "median": 30.9,
+   "median": 30.0,
    "min": 23.1,
-   "max": 42.9,
-   "bil": 99,
+   "max": 38.9,
+   "bil": 98,
    "premis": 8,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9618,7 +9618,7 @@
    "max": 29.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9635,12 +9635,12 @@
    "kod": 1555,
    "daerah": "Kinta",
    "bandar": "TANJUNG RAMBUTAN",
-   "median": 28.0,
+   "median": 30.0,
    "min": 24.0,
    "max": 30.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9651,7 +9651,7 @@
    "max": 39.9,
    "bil": 25,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9662,7 +9662,7 @@
    "max": 35.0,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9671,7 +9671,7 @@
    "median": 25.0,
    "min": 24.0,
    "max": 26.0,
-   "bil": 7,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-27"
   },
@@ -9684,7 +9684,7 @@
    "max": 34.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9695,7 +9695,7 @@
    "max": 34.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9717,7 +9717,7 @@
    "max": 37.59,
    "bil": 40,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9737,9 +9737,9 @@
    "median": 28.0,
    "min": 24.0,
    "max": 39.9,
-   "bil": 30,
+   "bil": 31,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9750,7 +9750,7 @@
    "max": 30.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9761,7 +9761,7 @@
    "max": 32.0,
    "bil": 25,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9772,18 +9772,18 @@
    "max": 37.99,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
    "daerah": "Manjung",
    "bandar": "SITIAWAN",
    "median": 29.0,
-   "min": 25.0,
+   "min": 26.0,
    "max": 34.0,
    "bil": 22,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9794,7 +9794,7 @@
    "max": 36.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1555,
@@ -9805,7 +9805,7 @@
    "max": 34.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1562,
@@ -10597,18 +10597,18 @@
    "max": 32.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Hulu Perak",
    "bandar": "GERIK",
    "median": 28.0,
-   "min": 25.0,
+   "min": 19.0,
    "max": 28.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-24"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10617,9 +10617,9 @@
    "median": 28.0,
    "min": 25.0,
    "max": 30.0,
-   "bil": 6,
+   "bil": 7,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10628,7 +10628,7 @@
    "median": 37.9,
    "min": 37.9,
    "max": 37.9,
-   "bil": 13,
+   "bil": 12,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -10641,7 +10641,7 @@
    "max": 32.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10652,18 +10652,18 @@
    "max": 35.59,
    "bil": 41,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Kinta",
    "bandar": "BATU GAJAH",
-   "median": 19.0,
+   "median": 20.0,
    "min": 18.0,
    "max": 32.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10674,18 +10674,18 @@
    "max": 24.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Kinta",
    "bandar": "IPOH",
    "median": 29.99,
-   "min": 12.0,
+   "min": 15.0,
    "max": 39.9,
-   "bil": 68,
+   "bil": 67,
    "premis": 6,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10718,18 +10718,29 @@
    "max": 24.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Kuala Kangsar",
    "bandar": "KUALA KANGSAR",
    "median": 34.0,
-   "min": 34.0,
+   "min": 32.0,
    "max": 34.0,
-   "bil": 7,
+   "bil": 8,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
+  },
+  {
+   "kod": 1916,
+   "daerah": "Kuala Kangsar",
+   "bandar": "MANONG",
+   "median": 32.0,
+   "min": 32.0,
+   "max": 32.0,
+   "bil": 1,
+   "premis": 1,
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10738,7 +10749,7 @@
    "median": 26.0,
    "min": 26.0,
    "max": 26.0,
-   "bil": 3,
+   "bil": 2,
    "premis": 1,
    "tarikh_terkini": "2026-11-19"
   },
@@ -10749,9 +10760,9 @@
    "median": 30.0,
    "min": 30.0,
    "max": 30.0,
-   "bil": 6,
+   "bil": 7,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10762,7 +10773,7 @@
    "max": 34.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10784,18 +10795,18 @@
    "max": 35.59,
    "bil": 22,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
    "daerah": "Larut, Matang & Selama",
    "bandar": "MATANG",
    "median": 26.0,
-   "min": 24.0,
+   "min": 26.0,
    "max": 26.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10837,9 +10848,9 @@
    "median": 26.0,
    "min": 24.0,
    "max": 30.0,
-   "bil": 10,
+   "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10850,7 +10861,7 @@
    "max": 32.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1916,
@@ -10870,7 +10881,7 @@
    "median": 30.0,
    "min": 28.0,
    "max": 30.0,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -10936,7 +10947,7 @@
    "median": 18.0,
    "min": 18.0,
    "max": 18.0,
-   "bil": 7,
+   "bil": 6,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -10947,9 +10958,9 @@
    "median": 16.0,
    "min": 15.0,
    "max": 18.0,
-   "bil": 9,
+   "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -10958,20 +10969,20 @@
    "median": 18.0,
    "min": 14.0,
    "max": 20.0,
-   "bil": 27,
+   "bil": 26,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
    "daerah": "Hulu Perak",
    "bandar": "GERIK",
-   "median": 16.5,
+   "median": 16.0,
    "min": 13.0,
    "max": 18.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -10982,18 +10993,18 @@
    "max": 18.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
    "daerah": "Hulu Perak",
    "bandar": "PENGKALAN HULU",
-   "median": 17.0,
+   "median": 16.5,
    "min": 16.0,
    "max": 18.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11004,7 +11015,7 @@
    "max": 15.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11015,7 +11026,7 @@
    "max": 16.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11024,9 +11035,9 @@
    "median": 20.0,
    "min": 18.0,
    "max": 20.0,
-   "bil": 13,
+   "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11037,7 +11048,7 @@
    "max": 17.0,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11046,9 +11057,9 @@
    "median": 17.9,
    "min": 14.99,
    "max": 20.0,
-   "bil": 57,
+   "bil": 58,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11066,11 +11077,11 @@
    "daerah": "Kinta",
    "bandar": "TANJUNG RAMBUTAN",
    "median": 16.0,
-   "min": 15.0,
+   "min": 16.0,
    "max": 18.0,
    "bil": 7,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11081,7 +11092,7 @@
    "max": 22.0,
    "bil": 15,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11090,7 +11101,7 @@
    "median": 18.0,
    "min": 18.0,
    "max": 18.0,
-   "bil": 3,
+   "bil": 2,
    "premis": 1,
    "tarikh_terkini": "2026-11-19"
   },
@@ -11101,9 +11112,9 @@
    "median": 17.0,
    "min": 16.0,
    "max": 17.0,
-   "bil": 11,
+   "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11114,16 +11125,16 @@
    "max": 20.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
    "daerah": "Larut, Matang & Selama",
    "bandar": "SIMPANG",
-   "median": 16.0,
+   "median": 17.0,
    "min": 16.0,
    "max": 18.0,
-   "bil": 3,
+   "bil": 2,
    "premis": 1,
    "tarikh_terkini": "2026-11-21"
   },
@@ -11134,9 +11145,9 @@
    "median": 18.0,
    "min": 14.0,
    "max": 18.0,
-   "bil": 20,
+   "bil": 19,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11145,7 +11156,7 @@
    "median": 15.0,
    "min": 14.0,
    "max": 16.0,
-   "bil": 12,
+   "bil": 11,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -11156,9 +11167,9 @@
    "median": 18.9,
    "min": 16.0,
    "max": 21.0,
-   "bil": 21,
+   "bil": 22,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11167,9 +11178,9 @@
    "median": 14.0,
    "min": 14.0,
    "max": 18.0,
-   "bil": 26,
+   "bil": 25,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11180,7 +11191,7 @@
    "max": 22.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1921,
@@ -11189,9 +11200,9 @@
    "median": 20.0,
    "min": 20.0,
    "max": 20.0,
-   "bil": 4,
+   "bil": 5,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11213,7 +11224,7 @@
    "max": 16.0,
    "bil": 9,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11221,10 +11232,10 @@
    "bandar": "SUNGKAI",
    "median": 13.5,
    "min": 12.0,
-   "max": 14.0,
+   "max": 16.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11235,7 +11246,7 @@
    "max": 11.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11246,7 +11257,7 @@
    "max": 12.99,
    "bil": 11,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11255,9 +11266,9 @@
    "median": 10.0,
    "min": 8.0,
    "max": 12.9,
-   "bil": 54,
+   "bil": 53,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11268,7 +11279,7 @@
    "max": 15.0,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11279,7 +11290,7 @@
    "max": 15.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11290,18 +11301,18 @@
    "max": 16.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Kerian",
    "bandar": "BAGAN SERAI",
-   "median": 9.99,
+   "median": 10.49,
    "min": 8.59,
    "max": 10.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11310,7 +11321,7 @@
    "median": 10.49,
    "min": 8.49,
    "max": 10.49,
-   "bil": 13,
+   "bil": 12,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -11323,7 +11334,7 @@
    "max": 14.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11332,9 +11343,9 @@
    "median": 10.99,
    "min": 9.59,
    "max": 13.0,
-   "bil": 42,
+   "bil": 41,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11345,7 +11356,7 @@
    "max": 16.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11356,27 +11367,27 @@
    "max": 15.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Kinta",
    "bandar": "IPOH",
-   "median": 10.95,
-   "min": 7.99,
+   "median": 10.99,
+   "min": 8.49,
    "max": 16.0,
-   "bil": 82,
+   "bil": 83,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Kinta",
    "bandar": "PENGKALAN",
    "median": 8.99,
-   "min": 7.99,
+   "min": 8.99,
    "max": 8.99,
-   "bil": 5,
+   "bil": 4,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -11397,10 +11408,10 @@
    "bandar": "TANJUNG RAMBUTAN",
    "median": 10.0,
    "min": 6.0,
-   "max": 14.0,
+   "max": 15.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11411,18 +11422,18 @@
    "max": 15.9,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "daerah": "Kuala Kangsar",
    "bandar": "MANONG",
-   "median": 13.5,
+   "median": 14.5,
    "min": 11.0,
    "max": 16.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-29"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11433,7 +11444,7 @@
    "max": 14.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11444,7 +11455,7 @@
    "max": 12.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11455,7 +11466,7 @@
    "max": 12.9,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11472,12 +11483,12 @@
    "kod": 2045,
    "daerah": "Larut, Matang & Selama",
    "bandar": "KAMUNTING",
-   "median": 11.59,
+   "median": 11.29,
    "min": 9.99,
    "max": 15.0,
-   "bil": 41,
+   "bil": 40,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11486,7 +11497,7 @@
    "median": 8.0,
    "min": 8.0,
    "max": 10.0,
-   "bil": 14,
+   "bil": 13,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -11499,7 +11510,7 @@
    "max": 12.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11510,7 +11521,7 @@
    "max": 21.9,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11521,7 +11532,7 @@
    "max": 15.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11532,7 +11543,7 @@
    "max": 15.0,
    "bil": 41,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11543,7 +11554,7 @@
    "max": 13.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11554,7 +11565,7 @@
    "max": 15.0,
    "bil": 21,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11565,7 +11576,7 @@
    "max": 18.0,
    "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
@@ -11576,7 +11587,7 @@
    "max": 28.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11585,7 +11596,7 @@
    "median": 13.0,
    "min": 7.99,
    "max": 16.0,
-   "bil": 22,
+   "bil": 21,
    "premis": 2,
    "tarikh_terkini": "2026-11-30"
   },
@@ -11596,7 +11607,7 @@
    "median": 16.0,
    "min": 15.0,
    "max": 18.0,
-   "bil": 11,
+   "bil": 10,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -11609,7 +11620,7 @@
    "max": 17.0,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11620,7 +11631,7 @@
    "max": 16.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11628,21 +11639,21 @@
    "bandar": "LANGKAP",
    "median": 11.99,
    "min": 11.99,
-   "max": 11.99,
+   "max": 13.99,
    "bil": 13,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Hilir Perak",
    "bandar": "TELUK INTAN",
-   "median": 12.0,
+   "median": 11.99,
    "min": 9.0,
    "max": 15.9,
-   "bil": 60,
+   "bil": 59,
    "premis": 5,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11653,7 +11664,7 @@
    "max": 16.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11664,7 +11675,7 @@
    "max": 15.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11673,7 +11684,7 @@
    "median": 15.0,
    "min": 14.0,
    "max": 15.0,
-   "bil": 11,
+   "bil": 10,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -11686,7 +11697,7 @@
    "max": 12.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11694,21 +11705,21 @@
    "bandar": "KERIAN SENTRAL MALL",
    "median": 13.9,
    "min": 13.9,
-   "max": 13.9,
+   "max": 16.9,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Kerian",
    "bandar": "KUALA KURAU",
-   "median": 16.0,
+   "median": 15.0,
    "min": 14.0,
    "max": 16.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11719,18 +11730,18 @@
    "max": 16.0,
    "bil": 37,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Kinta",
    "bandar": "BATU GAJAH",
-   "median": 14.5,
+   "median": 14.0,
    "min": 13.0,
    "max": 18.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11741,7 +11752,7 @@
    "max": 16.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11750,18 +11761,18 @@
    "median": 12.99,
    "min": 7.99,
    "max": 17.0,
-   "bil": 97,
+   "bil": 96,
    "premis": 7,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Kinta",
    "bandar": "PENGKALAN",
-   "median": 10.79,
+   "median": 10.89,
    "min": 9.99,
    "max": 10.99,
-   "bil": 9,
+   "bil": 8,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -11785,18 +11796,18 @@
    "max": 16.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Kuala Kangsar",
    "bandar": "KUALA KANGSAR",
-   "median": 13.95,
+   "median": 13.9,
    "min": 10.0,
    "max": 16.9,
-   "bil": 28,
+   "bil": 27,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11807,7 +11818,7 @@
    "max": 15.0,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11816,7 +11827,7 @@
    "median": 12.0,
    "min": 10.0,
    "max": 15.0,
-   "bil": 12,
+   "bil": 11,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -11829,7 +11840,7 @@
    "max": 16.0,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11840,7 +11851,7 @@
    "max": 15.99,
    "bil": 14,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11862,7 +11873,7 @@
    "max": 16.0,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11871,7 +11882,7 @@
    "median": 10.0,
    "min": 10.0,
    "max": 14.0,
-   "bil": 10,
+   "bil": 9,
    "premis": 1,
    "tarikh_terkini": "2026-11-30"
   },
@@ -11882,7 +11893,7 @@
    "median": 14.0,
    "min": 12.0,
    "max": 14.0,
-   "bil": 13,
+   "bil": 12,
    "premis": 1,
    "tarikh_terkini": "2026-11-29"
   },
@@ -11890,12 +11901,12 @@
    "kod": 2047,
    "daerah": "Larut, Matang & Selama",
    "bandar": "TAIPING",
-   "median": 12.0,
+   "median": 11.5,
    "min": 9.0,
    "max": 16.9,
-   "bil": 25,
+   "bil": 24,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11906,7 +11917,7 @@
    "max": 15.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-26"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11917,7 +11928,7 @@
    "max": 15.0,
    "bil": 42,
    "premis": 3,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11925,10 +11936,10 @@
    "bandar": "SETIAWAN",
    "median": 9.99,
    "min": 9.99,
-   "max": 11.99,
+   "max": 13.99,
    "bil": 12,
    "premis": 1,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11937,9 +11948,9 @@
    "median": 12.0,
    "min": 9.0,
    "max": 16.0,
-   "bil": 25,
+   "bil": 24,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
@@ -11950,18 +11961,18 @@
    "max": 18.0,
    "bil": 28,
    "premis": 2,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "daerah": "Perak Tengah",
    "bandar": "PARIT",
-   "median": 13.5,
+   "median": 14.0,
    "min": 10.0,
    "max": 16.0,
    "bil": 10,
    "premis": 1,
-   "tarikh_terkini": "2026-11-28"
+   "tarikh_terkini": "2026-12-01"
   }
  ],
  "negeri_median": [
@@ -11979,9 +11990,9 @@
    "median": 9.99,
    "min": 5.99,
    "max": 16.0,
-   "bil": 1180,
+   "bil": 1175,
    "premis": 109,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 52,
@@ -11997,9 +12008,9 @@
    "median": 12.99,
    "min": 7.0,
    "max": 20.9,
-   "bil": 508,
+   "bil": 509,
    "premis": 69,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 64,
@@ -12012,30 +12023,30 @@
   },
   {
    "kod": 69,
-   "median": 10.59,
+   "median": 10.0,
    "min": 3.59,
    "max": 16.0,
-   "bil": 210,
-   "premis": 46,
-   "tarikh_terkini": "2026-11-30"
+   "bil": 203,
+   "premis": 45,
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 70,
-   "median": 16.3,
+   "median": 16.9,
    "min": 7.99,
    "max": 29.9,
-   "bil": 940,
+   "bil": 912,
    "premis": 101,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 88,
    "median": 9.99,
    "min": 7.0,
    "max": 13.59,
-   "bil": 1200,
+   "bil": 1201,
    "premis": 99,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 350,
@@ -12051,18 +12062,18 @@
    "median": 34.0,
    "min": 19.99,
    "max": 49.9,
-   "bil": 947,
+   "bil": 939,
    "premis": 101,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 847,
    "median": 34.99,
    "min": 24.9,
    "max": 59.9,
-   "bil": 730,
+   "bil": 733,
    "premis": 83,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 849,
@@ -12105,9 +12116,9 @@
    "median": 15.0,
    "min": 5.99,
    "max": 24.0,
-   "bil": 1049,
+   "bil": 1042,
    "premis": 100,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1437,
@@ -12130,29 +12141,29 @@
   {
    "kod": 1475,
    "median": 47.9,
-   "min": 26.0,
+   "min": 24.0,
    "max": 75.0,
-   "bil": 102,
+   "bil": 103,
    "premis": 20,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1476,
    "median": 14.59,
    "min": 8.59,
    "max": 20.9,
-   "bil": 518,
-   "premis": 65,
-   "tarikh_terkini": "2026-11-30"
+   "bil": 517,
+   "premis": 64,
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1477,
-   "median": 17.9,
-   "min": 8.99,
+   "median": 17.99,
+   "min": 9.99,
    "max": 29.9,
-   "bil": 1022,
+   "bil": 1000,
    "premis": 107,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1545,
@@ -12177,9 +12188,9 @@
    "median": 30.0,
    "min": 20.99,
    "max": 45.99,
-   "bil": 1131,
+   "bil": 1123,
    "premis": 106,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1562,
@@ -12222,9 +12233,9 @@
    "median": 30.9,
    "min": 10.0,
    "max": 41.59,
-   "bil": 568,
-   "premis": 62,
-   "tarikh_terkini": "2026-11-30"
+   "bil": 572,
+   "premis": 63,
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 1919,
@@ -12240,27 +12251,27 @@
    "median": 16.0,
    "min": 10.9,
    "max": 22.0,
-   "bil": 516,
+   "bil": 511,
    "premis": 54,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2045,
    "median": 11.99,
    "min": 6.0,
    "max": 28.0,
-   "bil": 1170,
+   "bil": 1161,
    "premis": 105,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   },
   {
    "kod": 2047,
    "median": 12.99,
    "min": 5.99,
    "max": 18.0,
-   "bil": 1223,
+   "bil": 1215,
    "premis": 108,
-   "tarikh_terkini": "2026-11-30"
+   "tarikh_terkini": "2026-12-01"
   }
  ]
 }
